@@ -1,0 +1,180 @@
+@media screen and (min-width: 1280px) {
+    header {
+        a {
+            img {
+                margin-left: 3rem;
+            }
+        }
+    }
+
+    main {
+
+        .inicio::before {
+            background-image: linear-gradient(rgb(8 10 14 / .6), rgb(8 10 14 / .85)), url('assets/banner/banner-desktop.jpg');
+        }
+
+        .beneficios-cards {
+            padding: 0 5rem 2rem;
+            .pai-icone-textos {
+                display: grid;
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+                margin: 0rem;
+                padding: 2rem 5rem;
+
+                /* h4 {
+                    font-size: 1.1rem
+                }
+
+                p {
+                    font-size: .9rem
+                } */
+            }
+        }
+
+        .plano {
+            padding: 0rem 15rem 2rem;
+
+            .pai-textos-e-planos-listas {
+                .planos-listas {
+                    display: grid;
+                    grid-template-columns: repeat(3, minmax(0, 1fr));
+                    gap: 3rem;
+                    padding: 0rem;
+                    margin-top: 2rem;
+                }
+            }
+        }
+
+        .sobre {
+            padding: 1rem 15rem 3rem;
+
+            .pai-sobre {
+                margin: 0rem;
+                padding: 3rem;
+
+                .pai-sobre-texto-imagem {
+
+                    p {
+                        max-width: 80%;
+                    }
+
+                    img {
+                        width: 50%;
+                    }
+                }
+
+                .pai-sobre-cards {
+                    display: grid;
+                    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+                    /* h4 {
+                        font-size: 1rem;
+                    }
+
+                    p {
+                        font-size: .8rem;
+                    } */
+                }
+            }
+        }
+
+        .solucoes {
+            padding: 1rem 15rem 3rem;
+
+            .avo-solucao {
+
+                .pai-solucao {
+                    display: grid;
+                    grid-template-columns: repeat(3, minmax(0, 1fr));
+                    gap: 3rem;
+                }
+            }
+        }
+
+        .como-funciona {
+            padding: 1rem 7rem 3rem;
+
+            .pai-como-funciona-lista {
+
+                div {
+                    img {
+                        width: 50%;
+                    }
+                }
+
+                ol {
+                    display: grid;
+                    grid-template-columns: repeat(5, minmax(0, 1fr));
+                    align-items: stretch;
+                }
+            }
+        }
+
+        .galeria {
+            padding: 1rem 2rem 4rem;
+
+            .pai-galeria-texto-img {
+
+                padding: 2rem 0rem 0rem;
+
+                p {
+                    max-width: 70%;
+                }
+
+                .img-cards {
+                    display: grid;
+                    grid-template-columns: repeat(6, minmax(0, 1fr));
+                    width: 95%;
+                    padding: 1rem 0rem;
+                    margin: 0;
+                }
+            }
+        }
+
+        .depoimentos {
+            padding: 1rem 4rem 3rem;
+
+            .pai-texto-cards {
+                padding: 2rem 1rem;
+
+                .pai-cards-depoimentos {
+                    display: grid;
+                    grid-template-columns: repeat(6, minmax(0, 1fr));
+                    gap: 2rem;
+
+                    .filho-cards-depoimentos {
+                        padding: 1rem;
+
+                        p {
+                            margin: 1.5rem 0 0;
+                        }
+                    }
+                }
+            }
+        }
+
+        .faq {
+            padding: 1rem 11rem 2rem;
+
+            .pai-faq {
+                .faq-perguntas {
+                    gap: 1.5rem;
+                }
+            }
+        }
+
+        .contato {
+            padding: 1rem 15rem 2rem;
+        }
+    }
+}
+
+@media screen and (min-width: 1920px) {
+
+    main {
+
+        .inicio::before {
+            background-image: linear-gradient(rgb(8 10 14 / .6), rgb(8 10 14 / .85)), url('assets/banner/banner-desktop.jpg');
+        }
+    }
+}
